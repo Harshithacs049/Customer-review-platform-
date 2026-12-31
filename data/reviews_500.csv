@@ -1,0 +1,502 @@
+review,product_category,expected_sentiment,date,source
+Delivery took a month and customer care had no idea where my order was.,Electronics,negative,2026-03-07,amazon
+Expiry date was just 2 weeks away when delivered. Not acceptable.,Food & Beverage,mixed,2026-03-12,manual
+Size was perfect as per chart. Fast delivery in 2 days!,Fashion,mixed,2026-02-15,meesho
+Design is beautiful but sizing chart is inaccurate. Go one size up.,Fashion,mixed,2026-02-02,amazon
+Delivery was fast but the jar lid was broken when it arrived.,Food & Beverage,mixed,2026-03-08,flipkart
+Shampoo made my hair extremely dry and frizzy after regular use.,Beauty & Personal Care,mixed,2026-01-25,meesho
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-06,flipkart
+Love the display but battery drains fast with heavy use.,Electronics,positive,2026-01-06,flipkart
+Effective product but the pump dispenser keeps getting clogged.,Beauty & Personal Care,mixed,2026-01-10,amazon
+Stitching came undone after just first wash. Very poor quality.,Fashion,mixed,2026-01-10,flipkart
+Nice design but fabric quality could be better for this price.,Fashion,mixed,2026-02-03,manual
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-03-12,amazon
+The camera quality is simply breathtaking. Every photo looks professional.,Electronics,positive,2026-01-06,amazon
+Saree drapes beautifully. Zari work is intricate and gorgeous.,Fashion,mixed,2026-01-19,amazon
+Delivery was fast but the jar lid was broken when it arrived.,Food & Beverage,mixed,2026-02-01,amazon
+Quick delivery and the biscuits were perfectly crisp inside sealed pack.,Food & Beverage,mixed,2026-02-11,manual
+The phone heats up excessively during charging. Safety concern.,Electronics,mixed,2026-02-22,flipkart
+Very fragile item but zero bubble wrap inside. Arrived cracked.,Electronics,negative,2026-02-18,amazon
+Moisturizer absorbed instantly and skin felt hydrated all day long.,Beauty & Personal Care,mixed,2026-03-20,amazon
+Product was expired when delivered. Completely unacceptable!,Beauty & Personal Care,mixed,2026-02-04,amazon
+Material is thin and see-through. Not as described at all.,Fashion,mixed,2026-01-14,meesho
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-02-27,flipkart
+The packaging is eco-friendly and keeps the product fresh for months.,Food & Beverage,mixed,2026-03-27,meesho
+Colors are vibrant and did not fade even after 10 washes.,Fashion,mixed,2026-03-25,amazon
+Hair fall reduced visibly in just 2 weeks. Miracle product honestly!,Food & Beverage,mixed,2026-03-19,amazon
+The night cream is deeply nourishing. Woke up with glowing skin!,Beauty & Personal Care,mixed,2026-02-25,meesho
+Perfume is long lasting and gets compliments wherever I go!,Beauty & Personal Care,mixed,2026-02-11,meesho
+Fabric quality is exceptional. Feels soft and luxurious on skin.,Fashion,mixed,2026-01-20,flipkart
+Decent product. Not as advertised but acceptable quality overall.,Electronics,positive,2026-01-16,amazon
+Delivered in beautiful packaging with a gift wrap option available.,Fashion,mixed,2026-01-04,flipkart
+Never received my order. Delivery guy marked it delivered but nothing came.,Electronics,negative,2026-03-18,flipkart
+Received wrong color. Support took 2 weeks to process the return.,Fashion,mixed,2026-02-01,meesho
+Stitching is excellent and the fit is just perfect for my body.,Food & Beverage,mixed,2026-02-02,flipkart
+Packaging was broken and product leaked all over the box.,Beauty & Personal Care,mixed,2026-03-21,manual
+"Delayed 18 days, and when arrived the remote was missing from the box.",Electronics,negative,2026-03-09,amazon
+Fragrance is synthetic and overwhelming. Gave me a headache.,Beauty & Personal Care,mixed,2026-01-30,amazon
+Way too salty for my taste. Returned it immediately.,Food & Beverage,mixed,2026-03-13,amazon
+5G connectivity is excellent in my city. Speeds are very impressive.,Beauty & Personal Care,mixed,2026-03-20,meesho
+Quantity is good and taste is consistent batch after batch. Love it!,Fashion,mixed,2026-03-17,flipkart
+Good phone overall but the packaging was damaged when I received it.,Electronics,positive,2026-01-23,flipkart
+Fan remote stopped working after 2 weeks. Replacement took a month.,Home & Kitchen,mixed,2026-03-08,flipkart
+Cooker handle broke within one month. Very poor plastic quality.,Home & Kitchen,mixed,2026-02-02,manual
+"Non-stick coating is excellent, food does not stick at all. Easy clean.",Home & Kitchen,mixed,2026-02-27,manual
+Jeans fit perfectly and the denim quality is top notch.,Fashion,mixed,2026-03-08,manual
+Build quality feels premium. The design is sleek and very comfortable to hold.,Electronics,positive,2026-01-08,amazon
+Package was completely crushed during shipping. Screen cracked on arrival.,Electronics,negative,2026-03-02,amazon
+Box arrived crushed again! Third order with same delivery issue.,Food & Beverage,mixed,2026-03-14,meesho
+Storage containers are airtight and keep food fresh for weeks.,Home & Kitchen,mixed,2026-03-05,meesho
+Artificial flavor is very strong and leaves a bad aftertaste.,Food & Beverage,mixed,2026-03-18,manual
+Water purifier installation was easy and support team was very helpful.,Home & Kitchen,mixed,2026-03-15,meesho
+Color completely different from website photo. Very misleading listing.,Fashion,mixed,2026-02-26,manual
+Jeans fit perfectly and the denim quality is top notch.,Fashion,mixed,2026-03-10,flipkart
+Material is thin and see-through. Not as described at all.,Fashion,mixed,2026-01-17,amazon
+Nice fragrance but effect lasts only 2 hours. Not long lasting.,Beauty & Personal Care,mixed,2026-01-07,flipkart
+The night cream is deeply nourishing. Woke up with glowing skin!,Beauty & Personal Care,mixed,2026-03-18,manual
+"Setup was extremely easy, up and running within 5 minutes of unboxing.",Electronics,positive,2026-01-24,amazon
+Taste is absolutely divine! Best instant coffee I have ever tried.,Food & Beverage,mixed,2026-02-08,meesho
+Perfect fit! Sizing chart was accurate and true to measurements.,Fashion,mixed,2026-02-14,flipkart
+Night cream is very nourishing. Woke up with baby soft skin!,Fashion,mixed,2026-02-05,meesho
+"बैटरी जल्दी खत्म हो जाती है, यह बड़ी समस्या है।",Electronics,positive,2026-02-14,amazon
+"Order split into two shipments, second one never arrived at all.",Electronics,negative,2026-03-01,amazon
+"Battery life is outstanding, easily lasts two full days on a single charge!",Electronics,positive,2026-01-11,flipkart
+Great stitching quality. Looks very premium and well finished.,Fashion,mixed,2026-03-25,amazon
+Nice taste but artificial color usage is concerning for health.,Food & Beverage,mixed,2026-02-16,manual
+Shampoo made my hair extremely dry and frizzy after regular use.,Beauty & Personal Care,mixed,2026-02-03,flipkart
+Expiry date is very close. Please send fresher stock next time.,Beauty & Personal Care,mixed,2026-03-27,flipkart
+Zipper broke on first use. Very cheap hardware used in this.,Fashion,mixed,2026-03-08,manual
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-18,amazon
+Good fitting but color faded slightly after second wash.,Fashion,mixed,2026-02-11,flipkart
+Courier service is terrible. Left package in sun for hours.,Electronics,negative,2026-03-01,flipkart
+"Super fast delivery, arrived in just one day. Packaging was secure and neat.",Electronics,positive,2026-01-30,amazon
+Size runs very small. Ordered L but it fits like M. Return process painful.,Fashion,mixed,2026-02-19,meesho
+Product was expired when delivered. Completely unacceptable!,Beauty & Personal Care,mixed,2026-01-10,flipkart
+Hair oil has reduced my hair fall significantly in just 3 weeks.,Beauty & Personal Care,mixed,2026-01-21,meesho
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-02-19,amazon
+Good value but setup instructions were confusing for first timers.,Electronics,positive,2026-01-25,flipkart
+Works well initially. Hope durability holds up over long term use.,Home & Kitchen,mixed,2026-03-19,flipkart
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-02-18,amazon
+Foundation has great coverage and matches Indian skin tones perfectly.,Beauty & Personal Care,mixed,2026-03-18,amazon
+"Packaging toot ke aayi thi, product theek tha thankfully.",Electronics,positive,2026-02-01,amazon
+Material is decent. Delivery was very fast. Average product overall.,Fashion,mixed,2026-02-28,meesho
+Color faded after second wash. Very poor dyeing quality used.,Food & Beverage,mixed,2026-02-08,amazon
+Nice fragrance but effect lasts only 2 hours. Not long lasting.,Beauty & Personal Care,mixed,2026-03-16,manual
+Worst purchase ever. Stopped working after 3 days. Fraud product!,Beauty & Personal Care,mixed,2026-02-09,flipkart
+Mixer grinder is extremely powerful and processes even hard items easily.,Home & Kitchen,mixed,2026-02-27,amazon
+ग्राहक सेवा बहुत खराब है। कोई जवाब नहीं देता।,Electronics,positive,2026-01-21,flipkart
+Product came without charger even though listing said included. Bad packaging.,Electronics,negative,2026-03-22,amazon
+Colors are vibrant and did not fade even after 10 washes.,Fashion,mixed,2026-02-01,manual
+Zipper broke on first use. Very cheap hardware used in this.,Fashion,mixed,2026-02-14,manual
+स्वाद अच्छा है लेकिन मात्रा बहुत कम है इस कीमत में।,Food & Beverage,mixed,2026-01-09,meesho
+Received wrong color. Support took 2 weeks to process the return.,Fashion,mixed,2026-03-14,amazon
+"Mango flavor is natural, not artificial. Kids absolutely love it!",Food & Beverage,mixed,2026-02-02,amazon
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-07,amazon
+"Mango flavor is natural, not artificial. Kids absolutely love it!",Food & Beverage,mixed,2026-02-21,meesho
+Delivery took a month and customer care had no idea where my order was.,Electronics,negative,2026-03-06,flipkart
+Mixer grinder is extremely powerful and processes even hard items easily.,Home & Kitchen,mixed,2026-02-08,amazon
+Taste is rich and consistent. Never disappointed with this brand.,Food & Beverage,mixed,2026-02-21,amazon
+Shoes look great but slightly tight. Needs a break-in period.,Fashion,mixed,2026-01-30,manual
+यह फोन बहुत अच्छा है! बैटरी पूरे दिन चलती है और कैमरा शानदार है।,Electronics,positive,2026-02-04,flipkart
+Nice portion size and the calorie count is clearly labeled.,Food & Beverage,mixed,2026-03-23,meesho
+Taste has changed recently. Old formula was much better.,Food & Beverage,mixed,2026-01-17,meesho
+"Value for money is exceptional, can't believe this quality at this price!",Electronics,positive,2026-02-13,flipkart
+Fabric quality is exceptional. Feels soft and luxurious on skin.,Fashion,mixed,2026-01-26,flipkart
+The green tea aroma is fresh and soothing. Great for evenings.,Food & Beverage,mixed,2026-03-16,meesho
+कपड़े की क्वालिटी अच्छी है लेकिन साइज थोड़ा छोटा है।,Fashion,mixed,2026-02-05,manual
+Nice fragrance but effect lasts only 2 hours. Not long lasting.,Beauty & Personal Care,mixed,2026-03-24,flipkart
+Packaging so poor that charger pin bent inside the box on arrival.,Electronics,negative,2026-02-24,flipkart
+Too oily for healthy snacking. Not recommended for diet conscious.,Fashion,mixed,2026-02-25,amazon
+Good for quick snacking. Wish there were more flavor options.,Food & Beverage,mixed,2026-03-26,amazon
+Looks good but stitching is slightly uneven at the hem area.,Fashion,mixed,2026-02-25,meesho
+Expiry date was just 2 weeks away when delivered. Not acceptable.,Food & Beverage,mixed,2026-02-03,flipkart
+Delivery took 3 weeks! Product was damaged when it finally arrived. Unacceptable.,Electronics,negative,2026-03-21,amazon
+Vacuum cleaner suction power is amazing. Picks up even pet hair.,Home & Kitchen,mixed,2026-02-01,meesho
+Jacket is warm and lightweight. Ideal for winter in Bangalore!,Fashion,mixed,2026-03-04,amazon
+Taste has changed recently. Old formula was much better.,Food & Beverage,mixed,2026-02-06,meesho
+Saree drapes beautifully. Zari work is intricate and gorgeous.,Fashion,mixed,2026-03-03,amazon
+Mold spotted inside the sealed pack. Disgusting. Refund needed.,Food & Beverage,mixed,2026-02-25,amazon
+डिलीवरी बहुत धीमी थी और पैकेजिंग खराब थी। निराश हूँ।,Electronics,positive,2026-01-21,amazon
+Very good performance for gaming. PUBG runs on max settings smoothly.,Electronics,mixed,2026-03-15,meesho
+Taste is great! Packaging could be more eco-friendly though.,Food & Beverage,mixed,2026-01-31,flipkart
+Size runs very small. Ordered L but it fits like M. Return process painful.,Fashion,mixed,2026-02-09,manual
+Expiry date was just 2 weeks away when delivered. Not acceptable.,Food & Beverage,mixed,2026-02-09,flipkart
+"Authentic flavor, just like homemade. My whole family loved it!",Food & Beverage,mixed,2026-01-18,meesho
+Screen to body ratio is gorgeous. Display is very bright outdoors.,Electronics,mixed,2026-02-05,meesho
+Good fitting but color faded slightly after second wash.,Fashion,mixed,2026-01-10,meesho
+"Non-stick coating is excellent, food does not stick at all. Easy clean.",Home & Kitchen,mixed,2026-03-01,manual
+"बैटरी जल्दी खत्म हो जाती है, यह बड़ी समस्या है।",Electronics,positive,2026-01-11,flipkart
+"Absolutely love this phone, best purchase of the year without doubt!",Electronics,mixed,2026-01-11,amazon
+Water purifier stopped working within 6 months. Bad durability.,Home & Kitchen,mixed,2026-01-10,amazon
+Delivery partner was rude and threw the package at my door.,Electronics,negative,2026-03-20,amazon
+Great nutritional value. Perfect post-workout protein snack.,Food & Beverage,mixed,2026-01-25,manual
+The earphones included in the box sound amazing for the price.,Electronics,positive,2026-02-03,flipkart
+"Terrible battery backup, drains in 4 hours with normal use.",Electronics,mixed,2026-03-17,meesho
+Vacuum cleaner accessories are useful and storage bag is handy.,Food & Beverage,mixed,2026-01-31,amazon
+Delivery complaint: item arrived 2 weeks late with torn packaging.,Electronics,negative,2026-03-12,flipkart
+Screen size is perfect for watching movies. Best purchase this year!,Electronics,positive,2026-02-12,flipkart
+Fan remote stopped working after 2 weeks. Replacement took a month.,Home & Kitchen,mixed,2026-03-03,meesho
+"Worst logistics partner. Package thrown over gate, product broken.",Electronics,negative,2026-03-19,flipkart
+Good value but setup instructions were confusing for first timers.,Electronics,positive,2026-01-01,flipkart
+Excellent shelf life and the resealable pouch is very convenient.,Food & Beverage,mixed,2026-01-23,meesho
+Very fragile item but zero bubble wrap inside. Arrived cracked.,Electronics,negative,2026-03-08,amazon
+त्वचा में बहुत निखार आया है! यह क्रीम सच में कमाल करती है।,Electronics,mixed,2026-03-02,flipkart
+Material is breathable and perfect for Indian summer weather.,Fashion,mixed,2026-03-22,flipkart
+Lipstick color is vibrant and stays on for 8 hours without touch up.,Beauty & Personal Care,mixed,2026-03-01,meesho
+डिलीवरी बहुत देरी से हुई और प्रोडक्ट भी खराब हालत में आया।,Beauty & Personal Care,mixed,2026-01-04,meesho
+Absolutely delicious! Reminds me of my grandmother's homemade recipe.,Home & Kitchen,mixed,2026-01-09,amazon
+The courier left the package in rain. Device was water damaged inside.,Electronics,negative,2026-02-19,amazon
+Perfume lasts all day with strong projection. Compliments all around!,Beauty & Personal Care,mixed,2026-02-11,amazon
+Nice taste but artificial color usage is concerning for health.,Food & Beverage,mixed,2026-02-15,manual
+Pressure cooker whistle mechanism is smooth and very safe to use.,Home & Kitchen,mixed,2026-03-17,meesho
+Pressure cooker whistle mechanism is smooth and very safe to use.,Home & Kitchen,mixed,2026-01-29,manual
+Cooker handle broke within one month. Very poor plastic quality.,Home & Kitchen,mixed,2026-01-16,flipkart
+Perfume lasts all day with strong projection. Compliments all around!,Beauty & Personal Care,mixed,2026-03-19,meesho
+Excellent shelf life and the resealable pouch is very convenient.,Food & Beverage,mixed,2026-02-04,meesho
+Very fragile item but zero bubble wrap inside. Arrived cracked.,Electronics,negative,2026-02-19,flipkart
+Great protein content and mixes easily without lumps. Recommended!,Fashion,mixed,2026-03-14,meesho
+Pressure cooker is sturdy but whistle is a bit too loud honestly.,Home & Kitchen,mixed,2026-02-22,manual
+Way too salty for my taste. Returned it immediately.,Food & Beverage,mixed,2026-03-16,meesho
+Shampoo makes hair incredibly soft and smells absolutely wonderful.,Beauty & Personal Care,mixed,2026-01-21,amazon
+Delivery partner was rude and threw the package at my door.,Electronics,negative,2026-02-23,flipkart
+Flavor is authentic and natural. Will definitely buy again soon.,Food & Beverage,mixed,2026-03-07,amazon
+Serum has visibly reduced my dark spots after 4 weeks of use.,Beauty & Personal Care,mixed,2026-02-06,manual
+Found a bug inside the packet. Extremely unhygienic and shocking.,Food & Beverage,mixed,2026-01-12,flipkart
+Shampoo makes hair incredibly soft and smells absolutely wonderful.,Beauty & Personal Care,mixed,2026-02-26,amazon
+Taste has changed recently. Old formula was much better.,Food & Beverage,mixed,2026-03-10,meesho
+Serum has visibly reduced my dark spots after 4 weeks of use.,Beauty & Personal Care,mixed,2026-03-06,manual
+Love the ethnic print! Fabric is comfortable for all day wear.,Home & Kitchen,mixed,2026-02-25,amazon
+Fragrance is synthetic and overwhelming. Gave me a headache.,Beauty & Personal Care,mixed,2026-02-06,manual
+"The display is gorgeous, colors are vivid and brightness is perfect outdoors.",Electronics,positive,2026-01-25,flipkart
+Very lightweight and portable. Fits perfectly in my shirt pocket.,Electronics,positive,2026-02-02,amazon
+"Order split into two shipments, second one never arrived at all.",Electronics,negative,2026-03-25,amazon
+Great stitching quality. Looks very premium and well finished.,Fashion,mixed,2026-03-20,amazon
+Waited 25 days for delivery. No updates from courier. Very disappointed.,Electronics,negative,2026-03-14,amazon
+Face wash lathers well and leaves skin feeling fresh and clean.,Beauty & Personal Care,mixed,2026-02-21,meesho
+Shoes are extremely comfortable and stylish. Great for walking.,Fashion,mixed,2026-01-16,manual
+Jeans fit perfectly and the denim quality is top notch.,Fashion,mixed,2026-02-17,flipkart
+Taste is great! Packaging could be more eco-friendly though.,Food & Beverage,mixed,2026-03-21,meesho
+Air purifier is silent and effective. AQI improved noticeably at home.,Home & Kitchen,mixed,2026-01-17,manual
+Delivered in just 2 days and packaging was very presentable too.,Electronics,mixed,2026-02-11,amazon
+"Nice design but installation required a professional, not DIY friendly.",Home & Kitchen,mixed,2026-03-13,flipkart
+"Authentic flavor, just like homemade. My whole family loved it!",Food & Beverage,mixed,2026-02-04,flipkart
+Non-stick coating started peeling off after 3 months. Health hazard!,Home & Kitchen,mixed,2026-02-10,amazon
+Sugar-free variant tastes just as good as original. Impressive!,Food & Beverage,mixed,2026-02-08,meesho
+Good moisturizer but too expensive for the quantity provided.,Beauty & Personal Care,mixed,2026-03-11,flipkart
+T-shirt material is thick and of premium quality. Love it!,Fashion,mixed,2026-01-29,flipkart
+"फास्ट चार्जिंग बहुत अच्छी है, आधे घंटे में फुल चार्ज!",Electronics,positive,2026-01-05,amazon
+Zipper broke on first use. Very cheap hardware used in this.,Fashion,mixed,2026-01-18,manual
+Fabric has strong chemical smell that does not go away after washing.,Fashion,mixed,2026-03-18,amazon
+Taste is absolutely divine! Best instant coffee I have ever tried.,Food & Beverage,mixed,2026-01-04,flipkart
+त्वचा के लिए अच्छा है लेकिन महंगा है। मिश्रित अनुभव।,Beauty & Personal Care,mixed,2026-02-04,flipkart
+Kids refused to eat it. Taste is very artificial and unnatural.,Electronics,mixed,2026-01-07,amazon
+The packaging is eco-friendly and keeps the product fresh for months.,Food & Beverage,mixed,2026-03-27,manual
+Sizing is accurate and material is premium. Very satisfied.,Beauty & Personal Care,mixed,2026-01-08,amazon
+Good protein per serving. Mixes well with water and milk both.,Food & Beverage,mixed,2026-02-05,meesho
+Bedsheets are super soft and the colors are gorgeous on the bed.,Home & Kitchen,mixed,2026-02-15,manual
+Sugar-free variant tastes just as good as original. Impressive!,Food & Beverage,mixed,2026-02-13,flipkart
+Completely fake product. Material feels like cheap plastic cloth.,Fashion,mixed,2026-01-24,amazon
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-10,flipkart
+Air purifier is silent and effective. AQI improved noticeably at home.,Home & Kitchen,mixed,2026-03-26,meesho
+Packaging was torn and half the chips were crushed and stale.,Food & Beverage,mixed,2026-01-15,amazon
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-03-17,flipkart
+"Performance is blazing fast, no lag at all even with heavy multitasking.",Electronics,positive,2026-01-25,amazon
+Waited 25 days for delivery. No updates from courier. Very disappointed.,Electronics,negative,2026-02-27,flipkart
+Air purifier filter is very expensive to replace every 3 months.,Electronics,mixed,2026-02-01,flipkart
+Screen size is perfect for watching movies. Best purchase this year!,Electronics,positive,2026-02-04,amazon
+Delivery was delayed by 2 weeks and the box looked like it was dropped.,Electronics,negative,2026-02-21,amazon
+"Order split into two shipments, second one never arrived at all.",Electronics,negative,2026-03-22,amazon
+Jacket is warm and lightweight. Ideal for winter in Bangalore!,Fashion,mixed,2026-01-18,manual
+"Fresh ingredients, natural taste, no artificial preservatives found.",Electronics,mixed,2026-01-12,meesho
+Never received my order. Delivery guy marked it delivered but nothing came.,Electronics,negative,2026-03-03,flipkart
+Good flavor but quantity is very less for the price charged.,Food & Beverage,mixed,2026-02-02,amazon
+Water purifier installation was easy and support team was very helpful.,Home & Kitchen,mixed,2026-02-24,meesho
+Delivery partner was rude and threw the package at my door.,Electronics,negative,2026-03-02,flipkart
+"The masala flavoring is perfectly balanced, not too spicy at all.",Food & Beverage,mixed,2026-03-12,flipkart
+"Battery charges wirelessly too, which is a fantastic added bonus!",Electronics,positive,2026-01-16,amazon
+Material is breathable and perfect for Indian summer weather.,Fashion,mixed,2026-01-26,amazon
+"Authentic flavor, just like homemade. My whole family loved it!",Food & Beverage,mixed,2026-02-07,flipkart
+Delivery took 3 weeks! Product was damaged when it finally arrived. Unacceptable.,Electronics,negative,2026-03-24,flipkart
+Package was completely crushed during shipping. Screen cracked on arrival.,Electronics,negative,2026-03-21,amazon
+"Sunscreen is lightweight, non-greasy and no white cast at all!",Beauty & Personal Care,mixed,2026-02-09,amazon
+"Sunscreen is lightweight, non-greasy and no white cast at all!",Beauty & Personal Care,mixed,2026-03-04,amazon
+Face wash lathers well and leaves skin feeling fresh and clean.,Beauty & Personal Care,mixed,2026-01-21,flipkart
+Storage containers are airtight and keep food fresh for weeks.,Home & Kitchen,mixed,2026-02-26,meesho
+Product came without charger even though listing said included. Bad packaging.,Electronics,negative,2026-02-21,amazon
+Cooker handle broke within one month. Very poor plastic quality.,Home & Kitchen,mixed,2026-01-28,meesho
+Another delayed delivery! 3 weeks wait and product was damaged.,Electronics,negative,2026-03-18,flipkart
+Artificial flavor is very strong and leaves a bad aftertaste.,Food & Beverage,mixed,2026-01-20,amazon
+Fake product sent. Tags are identical but material is completely different.,Home & Kitchen,mixed,2026-03-23,flipkart
+Shoes look great but slightly tight. Needs a break-in period.,Fashion,mixed,2026-03-02,amazon
+Shoes are extremely comfortable and stylish. Great for walking.,Fashion,mixed,2026-02-04,manual
+"Nice design but installation required a professional, not DIY friendly.",Home & Kitchen,mixed,2026-01-16,manual
+Return process was nightmare. Took 3 weeks for refund to process.,Food & Beverage,mixed,2026-03-06,meesho
+"Non-stick coating is excellent, food does not stick at all. Easy clean.",Home & Kitchen,mixed,2026-03-10,flipkart
+"The gaming performance is excellent, no heating issues at all.",Home & Kitchen,mixed,2026-01-13,meesho
+Foundation has great coverage and matches Indian skin tones perfectly.,Beauty & Personal Care,mixed,2026-02-28,amazon
+Knife set is razor sharp and comes in a nice wooden storage block.,Home & Kitchen,mixed,2026-03-02,meesho
+The kurta design is elegant and got so many compliments at office.,Fashion,mixed,2026-02-19,amazon
+Healthy ingredients but texture is too dry. Needs improvement.,Food & Beverage,mixed,2026-02-25,amazon
+Saree drapes beautifully. Zari work is intricate and gorgeous.,Fashion,mixed,2026-03-02,amazon
+Good flavor but quantity is very less for the price charged.,Food & Beverage,mixed,2026-02-16,amazon
+Excellent shelf life and the resealable pouch is very convenient.,Food & Beverage,mixed,2026-01-29,flipkart
+Bedsheets are super soft and the colors are gorgeous on the bed.,Home & Kitchen,mixed,2026-02-13,amazon
+Perfect perfect perfect perfect perfect perfect perfect perfect perfect,Electronics,spam,2026-03-25,amazon
+Serum has visibly reduced my dark spots after 4 weeks of use.,Beauty & Personal Care,mixed,2026-01-23,amazon
+"Back panel feels great in hand, does not attract fingerprints at all.",Electronics,positive,2026-01-05,amazon
+Packaging was broken and product leaked all over the box.,Beauty & Personal Care,mixed,2026-02-24,amazon
+Jacket is warm and lightweight. Ideal for winter in Bangalore!,Fashion,mixed,2026-01-14,amazon
+"Sunscreen is lightweight, non-greasy and no white cast at all!",Beauty & Personal Care,mixed,2026-02-14,manual
+Battery is great but delivery took way too long. 3 stars.,Electronics,positive,2026-01-04,amazon
+"Delayed 18 days, and when arrived the remote was missing from the box.",Electronics,negative,2026-03-02,flipkart
+Ceiling fan runs silently and the remote control is very convenient.,Home & Kitchen,mixed,2026-01-24,manual
+Fan remote stopped working after 2 weeks. Replacement took a month.,Home & Kitchen,mixed,2026-01-20,flipkart
+"Performance is blazing fast, no lag at all even with heavy multitasking.",Electronics,positive,2026-02-01,amazon
+Lipstick shade matches website perfectly. Love the matte finish!,Home & Kitchen,mixed,2026-03-01,meesho
+Great build quality. Exactly as described on the product page.,Fashion,mixed,2026-01-29,flipkart
+Vacuum cleaner suction power is amazing. Picks up even pet hair.,Home & Kitchen,mixed,2026-01-07,meesho
+Good value but setup instructions were confusing for first timers.,Electronics,positive,2026-02-10,flipkart
+Completely fake product. Material feels like cheap plastic cloth.,Fashion,mixed,2026-03-26,meesho
+Delivered in beautiful packaging with a gift wrap option available.,Fashion,mixed,2026-02-28,manual
+Bedsheets are super soft and the colors are gorgeous on the bed.,Home & Kitchen,mixed,2026-03-02,manual
+"Super fast delivery, arrived in just one day. Packaging was secure and neat.",Electronics,positive,2026-02-12,amazon
+Size was perfect as per chart. Fast delivery in 2 days!,Fashion,mixed,2026-03-14,flipkart
+डिलीवरी बहुत धीमी थी और पैकेजिंग खराब थी। निराश हूँ।,Electronics,positive,2026-01-13,amazon
+Good for quick snacking. Wish there were more flavor options.,Food & Beverage,mixed,2026-01-23,manual
+Camera is excellent. Wish the charging speed was faster though.,Electronics,positive,2026-01-18,amazon
+Fragrance is synthetic and overwhelming. Gave me a headache.,Beauty & Personal Care,mixed,2026-03-26,manual
+Fabric quality is exceptional. Feels soft and luxurious on skin.,Fashion,mixed,2026-03-11,amazon
+Jeans quality is outstanding. Denim is thick and durable grade.,Home & Kitchen,mixed,2026-01-10,flipkart
+Taste is rich and consistent. Never disappointed with this brand.,Food & Beverage,mixed,2026-02-28,meesho
+Caused skin breakout within first use. Very harsh chemicals inside.,Beauty & Personal Care,mixed,2026-02-21,amazon
+Healthy ingredients but texture is too dry. Needs improvement.,Food & Beverage,mixed,2026-02-15,flipkart
+Color completely different from website photo. Very misleading listing.,Fashion,mixed,2026-03-27,manual
+Good suction but dustbin is too small and needs frequent emptying.,Home & Kitchen,mixed,2026-03-14,meesho
+Looks good but stitching is slightly uneven at the hem area.,Fashion,mixed,2026-02-13,manual
+Face wash lathers well and leaves skin feeling fresh and clean.,Beauty & Personal Care,mixed,2026-02-22,manual
+"The masala flavoring is perfectly balanced, not too spicy at all.",Food & Beverage,mixed,2026-03-27,manual
+The kurta design is elegant and got so many compliments at office.,Fashion,mixed,2026-03-21,flipkart
+Handles on cooker feel loose. Concerned it may fall while full.,Food & Beverage,mixed,2026-02-14,flipkart
+The dark chocolate flavor is intense and premium quality.,Food & Beverage,mixed,2026-03-24,manual
+Vacuum cleaner suction power is amazing. Picks up even pet hair.,Home & Kitchen,mixed,2026-02-11,flipkart
+Shoes are extremely comfortable and stylish. Great for walking.,Fashion,mixed,2026-01-21,meesho
+Delivery took 22 days. By then product had visible transit damage.,Electronics,negative,2026-03-22,flipkart
+Hair oil has reduced my hair fall significantly in just 3 weeks.,Beauty & Personal Care,mixed,2026-03-27,amazon
+Good moisturizer but too expensive for the quantity provided.,Beauty & Personal Care,mixed,2026-02-05,flipkart
+"Delayed 18 days, and when arrived the remote was missing from the box.",Electronics,negative,2026-03-20,flipkart
+"Night mode photography is impressive, very little noise in dark shots.",Electronics,positive,2026-01-28,amazon
+Dress looks exactly as shown in photos. Very happy with purchase.,Fashion,mixed,2026-03-19,amazon
+BEST PRODUCT EVER!!!! BUY NOW!!!! AMAZING DEAL!!!! 5 STARS!!!!,Electronics,spam,2026-03-11,amazon
+Why is delivery always so bad? 20 days and still not received.,Electronics,negative,2026-03-12,flipkart
+Mixer grinder is extremely powerful and processes even hard items easily.,Home & Kitchen,mixed,2026-03-08,manual
+Good suction but dustbin is too small and needs frequent emptying.,Home & Kitchen,mixed,2026-03-17,meesho
+Taste is okay but packaging leaks. Needs better sealing.,Food & Beverage,mixed,2026-02-19,flipkart
+The earphones included in the box sound amazing for the price.,Electronics,positive,2026-01-09,amazon
+T-shirt material is thick and of premium quality. Love it!,Fashion,mixed,2026-02-19,manual
+Stitching came undone after just first wash. Very poor quality.,Fashion,mixed,2026-03-12,manual
+"The fingerprint sensor is lightning fast, unlocks in under a second.",Electronics,positive,2026-01-24,flipkart
+Packaging was broken and product leaked all over the box.,Beauty & Personal Care,mixed,2026-03-08,manual
+Design is beautiful but sizing chart is inaccurate. Go one size up.,Fashion,mixed,2026-01-18,flipkart
+Pressure cooker whistle mechanism is smooth and very safe to use.,Home & Kitchen,mixed,2026-02-05,amazon
+"Ceiling fan has excellent air throw, cools large room effectively.",Beauty & Personal Care,mixed,2026-02-21,meesho
+Non-stick coating started peeling off after 3 months. Health hazard!,Home & Kitchen,mixed,2026-01-15,amazon
+Product was completely different from what was shown in photo.,Food & Beverage,mixed,2026-02-14,meesho
+Hair oil has reduced my hair fall significantly in just 3 weeks.,Beauty & Personal Care,mixed,2026-01-27,flipkart
+स्वाद बहुत अच्छा है! पूरे परिवार को पसंद आया यह प्रोडक्ट।,Home & Kitchen,mixed,2026-02-23,flipkart
+"Order split into two shipments, second one never arrived at all.",Electronics,negative,2026-02-19,amazon
+The dark chocolate flavor is intense and premium quality.,Food & Beverage,mixed,2026-01-22,amazon
+Material is breathable and perfect for Indian summer weather.,Fashion,mixed,2026-01-27,manual
+Very lightweight and portable. Fits perfectly in my shirt pocket.,Electronics,positive,2026-01-29,flipkart
+Zero preservatives and still tastes great. Healthy choice!,Food & Beverage,mixed,2026-01-12,manual
+Great nutritional value. Perfect post-workout protein snack.,Food & Beverage,mixed,2026-01-14,manual
+Found plastic piece inside. Extremely dangerous and irresponsible!,Home & Kitchen,mixed,2026-03-04,meesho
+Kurti design is lovely and breathable fabric. Will buy more colors!,Beauty & Personal Care,mixed,2026-02-24,meesho
+Amazing deal! Got it on sale and quality exceeds expectations completely.,Home & Kitchen,mixed,2026-01-29,amazon
+Completely fake product. Material feels like cheap plastic cloth.,Fashion,mixed,2026-03-22,flipkart
+Delivery was prompt and the product is exactly as advertised online.,Fashion,mixed,2026-01-17,meesho
+Caused skin breakout within first use. Very harsh chemicals inside.,Beauty & Personal Care,mixed,2026-01-04,amazon
+Color completely different from website photo. Very misleading listing.,Fashion,mixed,2026-02-20,flipkart
+Perfect party wear! Got so many compliments from friends and family.,Electronics,mixed,2026-01-29,flipkart
+Stitching came undone after just first wash. Very poor quality.,Fashion,mixed,2026-01-22,manual
+Delivery partner was rude and threw the package at my door.,Electronics,negative,2026-03-03,amazon
+The green tea aroma is fresh and soothing. Great for evenings.,Food & Beverage,mixed,2026-03-26,flipkart
+कपड़े की क्वालिटी अच्छी है लेकिन साइज थोड़ा छोटा है।,Fashion,mixed,2026-03-11,amazon
+Water purifier installation was easy and support team was very helpful.,Home & Kitchen,mixed,2026-03-01,manual
+Good suction but dustbin is too small and needs frequent emptying.,Home & Kitchen,mixed,2026-01-11,flipkart
+Packaging says no added sugar but it tastes very sweet to me.,Food & Beverage,mixed,2026-03-21,amazon
+कपड़े की क्वालिटी बहुत बढ़िया है! साइज भी बिल्कुल सही है।,Fashion,mixed,2026-01-15,flipkart
+"बैटरी जल्दी खत्म हो जाती है, यह बड़ी समस्या है।",Electronics,positive,2026-01-20,amazon
+Beautiful saree with excellent zari work. Very happy customer!,Fashion,mixed,2026-01-10,flipkart
+Sunscreen is the best I have used! No sticky feeling at all.,Food & Beverage,mixed,2026-02-02,amazon
+Fabric has strong chemical smell that does not go away after washing.,Fashion,mixed,2026-02-20,amazon
+"The masala flavoring is perfectly balanced, not too spicy at all.",Food & Beverage,mixed,2026-01-05,manual
+Nice design but fabric quality could be better for this price.,Fashion,mixed,2026-01-09,meesho
+Packaging was so thin the phone corner dented during transport.,Electronics,negative,2026-03-26,amazon
+"Non-stick coating is excellent, food does not stick at all. Easy clean.",Home & Kitchen,mixed,2026-01-12,meesho
+Design is beautiful but sizing chart is inaccurate. Go one size up.,Fashion,mixed,2026-01-20,manual
+The kurta design is elegant and got so many compliments at office.,Fashion,mixed,2026-02-19,manual
+Delivery issue again. Box crushed and screen has a crack.,Electronics,negative,2026-02-26,flipkart
+Delivered with scratches on screen protector. Need better packing.,Food & Beverage,mixed,2026-02-24,meesho
+Decent product. Not as advertised but acceptable quality overall.,Electronics,positive,2026-01-09,amazon
+Works well initially. Hope durability holds up over long term use.,Home & Kitchen,mixed,2026-03-02,manual
+Software has too many bloatware apps pre-installed. Annoying.,Fashion,mixed,2026-03-13,flipkart
+Screen size is perfect for watching movies. Best purchase this year!,Electronics,positive,2026-01-22,amazon
+Mixer grinder is extremely powerful and processes even hard items easily.,Home & Kitchen,mixed,2026-03-20,manual
+Camera ka night mode bahut behtareen hai! Dil khush ho gaya.,Fashion,mixed,2026-01-04,amazon
+Never received my order. Delivery guy marked it delivered but nothing came.,Electronics,negative,2026-02-22,amazon
+Love the display but battery drains fast with heavy use.,Electronics,positive,2026-02-08,flipkart
+Non-stick coating started peeling off after 3 months. Health hazard!,Home & Kitchen,mixed,2026-02-03,meesho
+"बैटरी जल्दी खत्म हो जाती है, यह बड़ी समस्या है।",Electronics,positive,2026-01-08,amazon
+"फास्ट चार्जिंग बहुत अच्छी है, आधे घंटे में फुल चार्ज!",Electronics,positive,2026-01-30,amazon
+Delivered in beautiful packaging with a gift wrap option available.,Fashion,mixed,2026-02-23,amazon
+Decent product. Not as advertised but acceptable quality overall.,Electronics,positive,2026-02-03,amazon
+Storage containers are airtight and keep food fresh for weeks.,Home & Kitchen,mixed,2026-02-04,meesho
+Good protein per serving. Mixes well with water and milk both.,Food & Beverage,mixed,2026-03-07,manual
+Product was expired when delivered. Completely unacceptable!,Beauty & Personal Care,mixed,2026-02-22,amazon
+Package was completely crushed during shipping. Screen cracked on arrival.,Electronics,negative,2026-03-08,amazon
+Broke out in rashes after first use. Strongly suggest patch testing.,Electronics,mixed,2026-01-23,meesho
+कीमत के हिसाब से बहुत बढ़िया उत्पाद है। जरूर खरीदें!,Electronics,positive,2026-01-28,flipkart
+Perfume lasts all day with strong projection. Compliments all around!,Beauty & Personal Care,mixed,2026-02-07,amazon
+Mixer lasts long and motor is powerful. Five years and still going!,Beauty & Personal Care,mixed,2026-02-28,meesho
+Package was completely crushed during shipping. Screen cracked on arrival.,Electronics,negative,2026-03-02,amazon
+"Delayed 18 days, and when arrived the remote was missing from the box.",Electronics,negative,2026-03-03,amazon
+Water purifier TDS reduction is excellent. Tastes very clean now.,Electronics,mixed,2026-03-09,meesho
+I love this product I love this product I love this product so much,Electronics,spam,2026-03-20,amazon
+Water purifier stopped working within 6 months. Bad durability.,Home & Kitchen,mixed,2026-01-25,flipkart
+Extremely poor delivery experience. Product arrived with broken seal.,Electronics,negative,2026-03-16,amazon
+Material is decent. Delivery was very fast. Average product overall.,Fashion,mixed,2026-01-31,meesho
+Sound quality from the speakers is surprisingly loud and crystal clear.,Electronics,positive,2026-01-07,amazon
+"Mango flavor is natural, not artificial. Kids absolutely love it!",Food & Beverage,mixed,2026-03-01,manual
+"बैटरी जल्दी खत्म हो जाती है, यह बड़ी समस्या है।",Electronics,positive,2026-02-09,flipkart
+The green tea aroma is fresh and soothing. Great for evenings.,Food & Beverage,mixed,2026-03-06,manual
+Dress looks exactly as shown in photos. Very happy with purchase.,Fashion,mixed,2026-03-04,flipkart
+"Back panel feels great in hand, does not attract fingerprints at all.",Electronics,positive,2026-01-16,amazon
+"Order split into two shipments, second one never arrived at all.",Electronics,negative,2026-02-20,flipkart
+Perfect fit! Sizing chart was accurate and true to measurements.,Fashion,mixed,2026-01-04,amazon
+Software updates are timely and the UI is clean and intuitive.,Electronics,positive,2026-02-06,amazon
+Size runs very small. Ordered L but it fits like M. Return process painful.,Fashion,mixed,2026-03-27,meesho
+Delivery took 3 weeks! Product was damaged when it finally arrived. Unacceptable.,Electronics,negative,2026-03-19,amazon
+"Packaging is excellent, product stays fresh for a long time.",Beauty & Personal Care,mixed,2026-01-28,flipkart
+Air purifier is silent and effective. AQI improved noticeably at home.,Home & Kitchen,mixed,2026-01-12,meesho
+Shampoo makes hair incredibly soft and smells absolutely wonderful.,Beauty & Personal Care,mixed,2026-03-12,amazon
+Taste is absolutely divine! Best instant coffee I have ever tried.,Food & Beverage,mixed,2026-03-09,amazon
+T-shirt shrank after first wash. Material quality is very poor.,Electronics,mixed,2026-02-25,amazon
+Effective product but the pump dispenser keeps getting clogged.,Beauty & Personal Care,mixed,2026-01-12,manual
+Motor of the mixer is too noisy and vibrates violently on counter.,Home & Kitchen,mixed,2026-02-21,manual
+Lipstick color is vibrant and stays on for 8 hours without touch up.,Beauty & Personal Care,mixed,2026-02-03,amazon
+Amazing taste and very affordable price. Best buy in this category!,Electronics,mixed,2026-02-04,flipkart
+Moisturizer absorbed instantly and skin felt hydrated all day long.,Beauty & Personal Care,mixed,2026-01-04,flipkart
+Great stitching quality. Looks very premium and well finished.,Fashion,mixed,2026-03-11,manual
+Waited 25 days for delivery. No updates from courier. Very disappointed.,Electronics,negative,2026-03-11,amazon
+Delivery took 3 weeks! Product was damaged when it finally arrived. Unacceptable.,Electronics,negative,2026-03-12,flipkart
+Way too sweet for my taste. Needs less sugar in formulation.,Food & Beverage,mixed,2026-02-17,flipkart
+Non-stick coating peeled after 4 months. Concerned about health.,Electronics,mixed,2026-02-20,flipkart
+"Very sturdy pressure cooker, excellent safety valve mechanism.",Fashion,mixed,2026-01-12,flipkart
+Very fragile item but zero bubble wrap inside. Arrived cracked.,Electronics,negative,2026-02-26,amazon
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-14,flipkart
+"Excellent value, looks much more expensive than the actual price.",Fashion,mixed,2026-03-15,manual
+Zero preservatives and still tastes great. Healthy choice!,Food & Beverage,mixed,2026-02-26,flipkart
+Packaging was torn and half the chips were crushed and stale.,Food & Beverage,mixed,2026-01-05,amazon
+Moisturizer is too heavy for oily skin. Better for dry skin types.,Beauty & Personal Care,mixed,2026-03-24,meesho
+"पैकेजिंग में सुधार की जरूरत है, बॉक्स कुचला हुआ आया।",Electronics,positive,2026-01-31,amazon
+Extremely poor delivery experience. Product arrived with broken seal.,Electronics,negative,2026-02-25,flipkart
+"Night mode photography is impressive, very little noise in dark shots.",Electronics,positive,2026-01-06,amazon
+Found a bug inside the packet. Extremely unhygienic and shocking.,Food & Beverage,mixed,2026-01-04,amazon
+कपड़े की क्वालिटी अच्छी है लेकिन साइज थोड़ा छोटा है।,Fashion,mixed,2026-03-23,manual
+Package was completely crushed during shipping. Screen cracked on arrival.,Electronics,negative,2026-03-27,amazon
+Moisturizer absorbed instantly and skin felt hydrated all day long.,Beauty & Personal Care,mixed,2026-03-18,meesho
+buy this now best price best quality best delivery best best best,Electronics,spam,2026-02-08,amazon
+Water purifier stopped working within 6 months. Bad durability.,Home & Kitchen,mixed,2026-03-13,amazon
+Quick delivery and the biscuits were perfectly crisp inside sealed pack.,Food & Beverage,mixed,2026-03-27,flipkart
+"Excellent value, looks much more expensive than the actual price.",Fashion,mixed,2026-02-21,flipkart
+Taste is rich and consistent. Never disappointed with this brand.,Food & Beverage,mixed,2026-03-19,flipkart
+Extremely poor delivery experience. Product arrived with broken seal.,Electronics,negative,2026-03-12,amazon
+Display got dead pixels after one month. Quality control is poor.,Beauty & Personal Care,mixed,2026-02-12,meesho
+ग्राहक सेवा बहुत खराब है। कोई जवाब नहीं देता।,Electronics,positive,2026-01-05,flipkart
+Moisturizer absorbed instantly and skin felt hydrated all day long.,Beauty & Personal Care,mixed,2026-02-12,meesho
+"फास्ट चार्जिंग बहुत अच्छी है, आधे घंटे में फुल चार्ज!",Electronics,positive,2026-02-01,flipkart
+Caused skin breakout within first use. Very harsh chemicals inside.,Beauty & Personal Care,mixed,2026-01-30,meesho
+कीमत के हिसाब से बहुत बढ़िया उत्पाद है। जरूर खरीदें!,Electronics,positive,2026-01-28,amazon
+T-shirt material is thick and of premium quality. Love it!,Fashion,mixed,2026-03-01,meesho
+Found a bug inside the packet. Extremely unhygienic and shocking.,Food & Beverage,mixed,2026-01-21,manual
+"Packaging toot ke aayi thi, product theek tha thankfully.",Electronics,positive,2026-01-12,amazon
+The camera quality is simply breathtaking. Every photo looks professional.,Electronics,positive,2026-01-08,flipkart
+Nice design but fabric quality could be better for this price.,Fashion,mixed,2026-02-05,manual
+Zero preservatives and still tastes great. Healthy choice!,Food & Beverage,mixed,2026-02-05,amazon
+Effective product but the pump dispenser keeps getting clogged.,Beauty & Personal Care,mixed,2026-02-06,manual
+त्वचा के लिए अच्छा है लेकिन महंगा है। मिश्रित अनुभव।,Beauty & Personal Care,mixed,2026-02-04,flipkart
+Works well initially. Hope durability holds up over long term use.,Home & Kitchen,mixed,2026-02-16,flipkart
+Knife set is razor sharp and comes in a nice wooden storage block.,Home & Kitchen,mixed,2026-02-27,flipkart
+"Sunscreen is lightweight, non-greasy and no white cast at all!",Beauty & Personal Care,mixed,2026-01-22,meesho
+"Excellent value, looks much more expensive than the actual price.",Fashion,mixed,2026-01-31,flipkart
+Good fitting but color faded slightly after second wash.,Fashion,mixed,2026-01-02,manual
+Ceiling fan runs silently and the remote control is very convenient.,Home & Kitchen,mixed,2026-01-24,amazon
+Pressure cooker is sturdy but whistle is a bit too loud honestly.,Home & Kitchen,mixed,2026-01-11,flipkart
+Material is thin and see-through. Not as described at all.,Fashion,mixed,2026-01-21,manual
+Motor of the mixer is too noisy and vibrates violently on counter.,Home & Kitchen,mixed,2026-02-05,meesho
+"Battery backup kaafi acha hai, ek din aaram se chalta hai.",Fashion,mixed,2026-02-09,flipkart
+Sugar-free variant tastes just as good as original. Impressive!,Food & Beverage,mixed,2026-02-09,flipkart
+Lipstick color is vibrant and stays on for 8 hours without touch up.,Beauty & Personal Care,mixed,2026-01-21,meesho
+Perfect fit! Sizing chart was accurate and true to measurements.,Fashion,mixed,2026-01-09,manual
+"Nice design but installation required a professional, not DIY friendly.",Home & Kitchen,mixed,2026-02-07,flipkart
+Box was open and resealed with tape. Looked like returned product.,Electronics,negative,2026-03-24,flipkart
+Installation guide is confusing and missing key steps. Frustrating.,Food & Beverage,mixed,2026-01-10,meesho
+Material is decent. Delivery was very fast. Average product overall.,Fashion,mixed,2026-03-04,amazon
+Extremely poor delivery experience. Product arrived with broken seal.,Electronics,negative,2026-03-14,flipkart
+Never received my order. Delivery guy marked it delivered but nothing came.,Electronics,negative,2026-03-13,flipkart
+Taste is okay but packaging leaks. Needs better sealing.,Food & Beverage,mixed,2026-01-06,meesho
+Back glass cracked on slight drop. Very fragile build quality.,Food & Beverage,mixed,2026-01-20,meesho
+Again delayed! Fourth order with same delivery problem. Pathetic.,Electronics,negative,2026-03-15,flipkart
+Good protein per serving. Mixes well with water and milk both.,Food & Beverage,mixed,2026-02-05,amazon
+Shoe sole came off after one week. Very poor quality adhesive.,Food & Beverage,mixed,2026-02-18,meesho
+Ceiling fan runs silently and the remote control is very convenient.,Home & Kitchen,mixed,2026-02-02,flipkart
+Pressure cooker whistle mechanism is smooth and very safe to use.,Home & Kitchen,mixed,2026-02-08,manual
+The packaging is eco-friendly and keeps the product fresh for months.,Food & Beverage,mixed,2026-02-12,manual
+Nice portion size and the calorie count is clearly labeled.,Food & Beverage,mixed,2026-01-27,manual
+स्वाद अच्छा है लेकिन मात्रा बहुत कम है इस कीमत में।,Food & Beverage,mixed,2026-03-21,flipkart
+The night cream is deeply nourishing. Woke up with glowing skin!,Beauty & Personal Care,mixed,2026-02-10,meesho
+Fabric has strong chemical smell that does not go away after washing.,Fashion,mixed,2026-02-27,meesho
+Looks good but stitching is slightly uneven at the hem area.,Fashion,mixed,2026-02-12,meesho
+त्वचा के लिए अच्छा है लेकिन महंगा है। मिश्रित अनुभव।,Beauty & Personal Care,mixed,2026-03-23,manual
+"Packaging complaint: bubble wrap missing, glass cracked on arrival.",Electronics,negative,2026-03-08,flipkart
+Pressure cooker is sturdy but whistle is a bit too loud honestly.,Home & Kitchen,mixed,2026-01-13,flipkart
+Nice portion size and the calorie count is clearly labeled.,Food & Beverage,mixed,2026-01-29,amazon
+Completely different product sent. Wrong color and wrong size.,Fashion,mixed,2026-01-16,amazon
+Mold spotted inside the sealed pack. Disgusting. Refund needed.,Food & Beverage,mixed,2026-02-25,flipkart
+Size was perfect as per chart. Fast delivery in 2 days!,Fashion,mixed,2026-01-14,manual
+Great nutritional value. Perfect post-workout protein snack.,Food & Beverage,mixed,2026-01-15,amazon
+"Super fast delivery, arrived in just one day. Packaging was secure and neat.",Electronics,positive,2026-01-21,flipkart
+Foundation oxidizes on my skin after 2 hours. Color changes.,Beauty & Personal Care,mixed,2026-02-27,meesho
+"फास्ट चार्जिंग बहुत अच्छी है, आधे घंटे में फुल चार्ज!",Electronics,positive,2026-01-22,amazon
+Product expired. How can you send expired beauty products? Shocking.,Fashion,mixed,2026-01-20,flipkart
+Knife set is razor sharp and comes in a nice wooden storage block.,Home & Kitchen,mixed,2026-01-14,amazon
+Received wrong color. Support took 2 weeks to process the return.,Fashion,mixed,2026-01-11,manual
+Dress looks exactly as shown in photos. Very happy with purchase.,Fashion,mixed,2026-01-07,flipkart
+Product quality is fine but delivery was delayed by 3 weeks again.,Fashion,mixed,2026-01-01,amazon
+Stale product delivered. Clearly old stock being pushed out.,Home & Kitchen,mixed,2026-02-28,flipkart
+Foundation has great coverage and matches Indian skin tones perfectly.,Beauty & Personal Care,mixed,2026-02-22,manual
+The dark chocolate flavor is intense and premium quality.,Food & Beverage,mixed,2026-01-01,meesho
+Hair oil has reduced my hair fall significantly in just 3 weeks.,Beauty & Personal Care,mixed,2026-02-26,amazon
+Excellent phone! MIUI is smooth and the camera AI is impressive.,Home & Kitchen,mixed,2026-01-07,flipkart
+Screen is nice but I expected better performance for this price.,Electronics,positive,2026-01-17,amazon
+Product was completely different from what was shown in photo.,Food & Beverage,mixed,2026-02-17,flipkart
+Motor of the mixer is too noisy and vibrates violently on counter.,Home & Kitchen,mixed,2026-03-10,flipkart
+Good moisturizer but too expensive for the quantity provided.,Beauty & Personal Care,mixed,2026-03-22,manual
+Colors are vibrant and did not fade even after 10 washes.,Fashion,mixed,2026-02-22,meesho
+यह फोन बहुत अच्छा है! बैटरी पूरे दिन चलती है और कैमरा शानदार है।,Electronics,positive,2026-01-13,flipkart
+Shampoo made my hair extremely dry and frizzy after regular use.,Beauty & Personal Care,mixed,2026-01-23,manual
+Quick delivery and the biscuits were perfectly crisp inside sealed pack.,Food & Beverage,mixed,2026-03-26,amazon
+Performance is solid. Customer support took 3 days to respond though.,Electronics,positive,2026-01-15,amazon
+Shoes look great but slightly tight. Needs a break-in period.,Fashion,mixed,2026-01-23,meesho
+Great product! Highly recommended to all my friends and family.,Electronics,mixed,2026-02-05,amazon
+Pathetic delivery again. Box damaged and product scratched badly.,Electronics,mixed,2026-01-27,amazon
+Delivery delayed 3 weeks and no response from support team at all.,Electronics,mixed,2026-03-14,amazon
+Screen quality is amazing. Best display I have seen at this price.,Electronics,mixed,2026-02-27,amazon
+Tastes amazing! Natural ingredients and very healthy option.,Food & Beverage,mixed,2026-03-27,amazon
+Beautiful design and comfortable fit throughout the whole day.,Fashion,mixed,2026-02-24,amazon
+Mixer works great even after 2 years. Very durable product!,Home & Kitchen,mixed,2026-02-10,amazon
+Skin feels amazing after using this for just one week!,Beauty & Personal Care,mixed,2026-01-19,amazon
+यह प्रोडक्ट बहुत शानदार है! कीमत भी वाजिब है।,Electronics,mixed,2026-02-04,amazon
+Delivery bahut deri se aaya aur box bhi tuta hua tha yaar.,Electronics,mixed,2026-03-06,amazon
+Quality is superb and packaging is very secure and protective.,Fashion,mixed,2026-02-04,amazon
+Worst experience ever. Never buying from this site again!,Home & Kitchen,mixed,2026-02-13,amazon

@@ -1,0 +1,65 @@
+
+:root {
+  --brand: #4f6ef7;
+  --brand-dark: #3b5bdb;
+  --positive: #2ecc71;
+  --negative: #e74c3c;
+  --neutral: #95a5a6;
+  --bg: #0a0e1a;
+  --surface: #131929;
+  --border: rgba(255,255,255,0.06);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  font-family: 'DM Sans', sans-serif;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+h1, h2, h3, h4 { font-family: 'Syne', sans-serif; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+
+.card:hover { border-color: rgba(79,110,247,0.3); }
+
+.btn-primary {
+  background: var(--brand);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+
+.sentiment-positive { color: var(--positive); }
+.sentiment-negative { color: var(--negative); }
+.sentiment-neutral { color: var(--neutral); }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-positive { background: rgba(46,204,113,0.15); color: var(--positive); }
+.badge-negative { background: rgba(231,76,60,0.15); color: var(--negative); }
+.badge-neutral { background: rgba(149,165,166,0.15); color: var(--neutral); }
+.badge-spam { background: rgba(243,156,18,0.15); color: #f39c12; }
